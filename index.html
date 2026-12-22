@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docker Web Server</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #172033; }
+    header { background: #142b4a; color: white; padding: 28px 7%; }
+    main { max-width: 900px; margin: 55px auto; padding: 0 20px; }
+    .card { background: white; border-radius: 14px; padding: 30px; box-shadow: 0 8px 28px #17203314; }
+    h1 { margin-top: 0; } .badge { display: inline-block; background: #e2f8ea; color: #137333; padding: 8px 12px; border-radius: 20px; font-weight: bold; }
+    code { background: #eef2f8; padding: 3px 6px; border-radius: 5px; }
+    footer { text-align: center; color: #667085; padding: 25px; }
+  </style>
+</head>
+<body>
+  <header><h1>Dockerized Web Server</h1><p>Static website served by Nginx inside a Docker container</p></header>
+  <main>
+    <section class="card">
+      <span class="badge">● Server is running</span>
+      <h2>Deployment successful!</h2>
+      <p>This page is being delivered by <strong>Nginx</strong> running inside a <strong>Docker container</strong>.</p>
+      <h3>What this project demonstrates</h3>
+      <ul>
+        <li>Building a Docker image using a Dockerfile</li>
+        <li>Running and managing a container</li>
+        <li>Publishing a container port to the host machine</li>
+        <li>Checking container health and viewing logs</li>
+        <li>Managing the service with Docker Compose</li>
+      </ul>
+      <p>Open <code>http://localhost:8080</code> to view this page.</p>
+    </section>
+  </main>
+  <footer>Web Server using Docker — Learning Project</footer>
+</body>
+</html>
